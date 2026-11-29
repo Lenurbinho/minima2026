@@ -1,1 +1,1 @@
-const lastUpdate = "28/11/2026 à 16:21";
+const lastUpdate = "29/11/2026 à 16:24";
