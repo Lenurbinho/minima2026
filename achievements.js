@@ -836,16 +836,6 @@ const achievements = {
           "raw_date": "20 JUN 2026"
         }
       ],
-      "Hauteur": [
-        {
-          "name": "Lonny Tilus",
-          "perf": "2.05",
-          "date": "5 juil 2026",
-          "place": "Montgeron",
-          "raw_date": "05.07.26",
-          "source": "FFA-501"
-        }
-      ],
       "Perche": [
         {
           "name": "Valentin Kuch",
@@ -940,24 +930,6 @@ const achievements = {
       ]
     },
     "f": {
-      "800m": [
-        {
-          "name": "Lea Eid",
-          "perf": "2'04\"35",
-          "date": "30 mai 2026",
-          "place": "Karlsruhe (GER)",
-          "raw_date": "30.05.26",
-          "source": "FFA-208"
-        },
-        {
-          "name": "Alice Penciu-Jurin",
-          "perf": "2'06\"27",
-          "date": "20 juin 2026",
-          "place": "Ciney (BEL)",
-          "raw_date": "20.06.26",
-          "source": "FFA-208"
-        }
-      ],
       "1500m": [
         {
           "name": "Alice Penciu-jurin",
