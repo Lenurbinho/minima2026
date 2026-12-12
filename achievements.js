@@ -561,6 +561,29 @@ const achievements = {
           "raw_date": "04 JUN 2026"
         }
       ],
+      "100mH": [
+        {
+          "name": "Cyréna Samba-mayela",
+          "perf": "12\"50",
+          "date": "20 juin 2026",
+          "place": "Southwestern University Track Stadium, Georgetown, TX (USA)",
+          "raw_date": "20 JUN 2026"
+        },
+        {
+          "name": "Sacha Alessandrini",
+          "perf": "12\"53",
+          "date": "19 juin 2026",
+          "place": "Stade Pierre de Coubertin, Montgeron (FRA)",
+          "raw_date": "19 JUN 2026"
+        },
+        {
+          "name": "Laeticia Bapté",
+          "perf": "12\"60",
+          "date": "03 juil 2026",
+          "place": "Stade Raymond Petit, Tomblaine (FRA)",
+          "raw_date": "03 JUL 2026"
+        }
+      ],
       "400mH": [
         {
           "name": "Louise Maraval",
@@ -734,7 +757,7 @@ const achievements = {
       ],
       "800m": [
         {
-          "name": "G-E",
+          "name": "Axel Mougel-Depoutot",
           "perf": "1'48\"79",
           "date": "6 juin 2026",
           "place": "Strasbourg",
@@ -742,7 +765,7 @@ const achievements = {
           "source": "FFA-208"
         },
         {
-          "name": "Pca",
+          "name": "Yannis Le Ruyet",
           "perf": "1'49\"51",
           "date": "19 juin 2026",
           "place": "Grasse",
@@ -750,11 +773,19 @@ const achievements = {
           "source": "FFA-208"
         },
         {
-          "name": "Ara",
+          "name": "Clement Maspimby",
           "perf": "1'51\"02",
           "date": "20 juin 2026",
           "place": "Saint etienne",
           "raw_date": "20.06.26",
+          "source": "FFA-208"
+        },
+        {
+          "name": "Louis Estublier",
+          "perf": "1'51\"43",
+          "date": "6 juin 2026",
+          "place": "Firminy",
+          "raw_date": "06.06.26",
           "source": "FFA-208"
         }
       ],
@@ -786,7 +817,7 @@ const achievements = {
       ],
       "3000m": [
         {
-          "name": "Pca",
+          "name": "Meziane Benhammou",
           "perf": "8'00\"40",
           "date": "1 juil 2026",
           "place": "Saint maur des fosse",
@@ -799,13 +830,6 @@ const achievements = {
           "date": "06 juin 2026",
           "place": "Putbosstadion, Oordegem (BEL)",
           "raw_date": "06 JUN 2026"
-        },
-        {
-          "name": "Meziane Benhammou",
-          "perf": "8'05\"06",
-          "date": "10 juin 2026",
-          "place": "Stade Delort, Marseille (FRA)",
-          "raw_date": "10 JUN 2026"
         }
       ],
       "110mH": [
@@ -950,9 +974,8 @@ const achievements = {
           "name": "Jayden Metainville",
           "perf": "15.49",
           "date": "13 juin 2026",
-          "place": "Oullins",
-          "raw_date": "13.06.26",
-          "source": "FFA-504"
+          "place": "Stade Christian Plaziat, Pierre-Bénite (FRA)",
+          "raw_date": "13 JUN 2026"
         }
       ],
       "Disque": [
@@ -960,9 +983,8 @@ const achievements = {
           "name": "Tim Lartigaut",
           "perf": "59.07",
           "date": "14 juin 2026",
-          "place": "Castres",
-          "raw_date": "14.06.26",
-          "source": "FFA-615"
+          "place": "Stade Municipal Du Travet, Castres (FRA)",
+          "raw_date": "14 JUN 2026"
         }
       ],
       "5000m Marche": [
@@ -1010,20 +1032,18 @@ const achievements = {
       ],
       "1500m": [
         {
-          "name": "Alice Penciu-Jurin",
+          "name": "Alice Penciu-jurin",
           "perf": "4'11\"41",
-          "date": "4 juil 2026",
-          "place": "Decines charpieu",
-          "raw_date": "04.07.26",
-          "source": "FFA-215"
+          "date": "04 juil 2026",
+          "place": "Stade Raymond Troussier, Decines (FRA)",
+          "raw_date": "04 JUL 2026"
         },
         {
-          "name": "Lea Eid",
+          "name": "Léa Eid",
           "perf": "4'18\"81",
-          "date": "6 juin 2026",
-          "place": "Strasbourg",
-          "raw_date": "06.06.26",
-          "source": "FFA-215"
+          "date": "06 juin 2026",
+          "place": "Stade d'Athlétisme Hautepierre, Strasbourg (FRA)",
+          "raw_date": "06 JUN 2026"
         },
         {
           "name": "Celeste Lardon",
@@ -1044,28 +1064,25 @@ const achievements = {
       ],
       "3000m": [
         {
-          "name": "Alice Penciu-Jurin",
+          "name": "Alice Penciu-jurin",
           "perf": "9'20\"26",
           "date": "17 mai 2026",
-          "place": "Chalons en champagne",
-          "raw_date": "17.05.26",
-          "source": "FFA-230"
+          "place": "Stade des Frères Lauvaux, Chalons-en-Champagne (FRA)",
+          "raw_date": "17 MAY 2026"
         },
         {
           "name": "Pauline Daumas",
           "perf": "9'21\"23",
           "date": "20 juin 2026",
-          "place": "Ales",
-          "raw_date": "20.06.26",
-          "source": "FFA-230"
+          "place": "Stade Raphaël Pujazon, Ales (FRA)",
+          "raw_date": "20 JUN 2026"
         },
         {
           "name": "Jade El Himer",
           "perf": "9'34\"38",
           "date": "17 juin 2026",
-          "place": "Saint maur des fosse",
-          "raw_date": "17.06.26",
-          "source": "FFA-230"
+          "place": "Stade Adolphe Cheron, St-Maur (FRA)",
+          "raw_date": "17 JUN 2026"
         },
         {
           "name": "Rose Simonneau-Violleau",
@@ -1074,6 +1091,15 @@ const achievements = {
           "place": "Niort",
           "raw_date": "27.05.26",
           "source": "FFA-230"
+        }
+      ],
+      "100mH": [
+        {
+          "name": "Anna Peeters",
+          "perf": "13\"07",
+          "date": "19 juin 2026",
+          "place": "Stade Georges Carcassone, Aix-en-Provence (FRA)",
+          "raw_date": "19 JUN 2026"
         }
       ],
       "400mH": [
@@ -1086,14 +1112,29 @@ const achievements = {
           "source": "FFA-340"
         }
       ],
+      "Perche": [
+        {
+          "name": "Julie Bourgis",
+          "perf": "4.30",
+          "date": "19 juin 2026",
+          "place": "Stade Pierre Carous, Valenciennes (FRA)",
+          "raw_date": "19 JUN 2026"
+        },
+        {
+          "name": "Isild Drouet",
+          "perf": "4.25",
+          "date": "18 juin 2026",
+          "place": "Stade Pierre Paul Bernard, Talence (FRA)",
+          "raw_date": "18 JUN 2026"
+        }
+      ],
       "Triple": [
         {
-          "name": "Suzanne Cornelie-Lenoir",
+          "name": "Suzanne Cornelie-lenoir",
           "perf": "12.86",
           "date": "13 juin 2026",
-          "place": "Oullins",
-          "raw_date": "13.06.26",
-          "source": "FFA-504"
+          "place": "Stade Christian Plaziat, Pierre-Bénite (FRA)",
+          "raw_date": "13 JUN 2026"
         }
       ],
       "Marteau": [
@@ -1135,12 +1176,18 @@ const achievements = {
     "m": {
       "400m": [
         {
+          "name": "Milann Klemenic",
+          "perf": "46\"03",
+          "date": "17 juil 2026",
+          "place": "Stade Charléty, Paris (FRA)",
+          "raw_date": "17 JUL 2026"
+        },
+        {
           "name": "Lucas Couderc",
           "perf": "46\"24",
           "date": "17 juil 2026",
-          "place": "Paris",
-          "raw_date": "17.07.26",
-          "source": "FFA-140"
+          "place": "Stade Charléty, Paris (FRA)",
+          "raw_date": "17 JUL 2026"
         }
       ],
       "1500m": [
@@ -1161,14 +1208,6 @@ const achievements = {
           "raw_date": "10 JUN 2026"
         },
         {
-          "name": "Occ",
-          "perf": "7'46\"78",
-          "date": "10 juin 2026",
-          "place": "Marseille",
-          "raw_date": "10.06.26",
-          "source": "FFA-230"
-        },
-        {
           "name": "Nadim Mameche",
           "perf": "8'00\"94",
           "date": "04 juil 2026",
@@ -1176,27 +1215,11 @@ const achievements = {
           "raw_date": "04 JUL 2026"
         },
         {
-          "name": "H-F",
-          "perf": "8'00\"94",
-          "date": "4 juil 2026",
-          "place": "Decines charpieu",
-          "raw_date": "04.07.26",
-          "source": "FFA-230"
-        },
-        {
           "name": "Romain Besnard",
           "perf": "8'01\"17",
           "date": "04 juil 2026",
           "place": "Stade Raymond Troussier, Decines (FRA)",
           "raw_date": "04 JUL 2026"
-        },
-        {
-          "name": "Ara",
-          "perf": "8'01\"17",
-          "date": "4 juil 2026",
-          "place": "Decines charpieu",
-          "raw_date": "04.07.26",
-          "source": "FFA-230"
         },
         {
           "name": "Yoann Debroucker",
@@ -1211,17 +1234,16 @@ const achievements = {
           "date": "04 juil 2026",
           "place": "Stade Raymond Troussier, Decines (FRA)",
           "raw_date": "04 JUL 2026"
-        },
-        {
-          "name": "G-E",
-          "perf": "8'02\"40",
-          "date": "4 juil 2026",
-          "place": "Decines charpieu",
-          "raw_date": "04.07.26",
-          "source": "FFA-230"
         }
       ],
       "5000m": [
+        {
+          "name": "Alois Abraham",
+          "perf": "13'48\"94",
+          "date": "20 mai 2026",
+          "place": "Estadio Enrique Lopez Cuenca, Nerja (ESP)",
+          "raw_date": "20 MAY 2026"
+        },
         {
           "name": "Occ",
           "perf": "13'48\"94",
@@ -1229,6 +1251,13 @@ const achievements = {
           "place": "Nerja (ESP)",
           "raw_date": "20.05.26",
           "source": "FFA-250"
+        },
+        {
+          "name": "Nadim Mameche",
+          "perf": "13'55\"50",
+          "date": "23 mai 2026",
+          "place": "Boudewijnstadion, Bruxelles (BEL)",
+          "raw_date": "23 MAY 2026"
         },
         {
           "name": "H-F",
@@ -1239,12 +1268,26 @@ const achievements = {
           "source": "FFA-250"
         },
         {
+          "name": "Eugene Niox-chateau",
+          "perf": "14'02\"80",
+          "date": "17 avr 2026",
+          "place": "Cougar Athletic Stadium, Azusa, CA (USA)",
+          "raw_date": "17 APR 2026"
+        },
+        {
           "name": "I-F",
           "perf": "14'02\"80",
           "date": "17 avr 2026",
           "place": "Azusa (USA)",
           "raw_date": "17.04.26",
           "source": "FFA-250"
+        },
+        {
+          "name": "Yoann Debroucker",
+          "perf": "14'03\"12",
+          "date": "30 mai 2026",
+          "place": "Stade Municipal, Ambilly (FRA)",
+          "raw_date": "30 MAY 2026"
         },
         {
           "name": "Ara",
@@ -1353,15 +1396,7 @@ const achievements = {
           "raw_date": "13 JUN 2026"
         },
         {
-          "name": "Nor",
-          "perf": "5.82",
-          "date": "13 juin 2026",
-          "place": "Oullins",
-          "raw_date": "13.06.26",
-          "source": "FFA-502"
-        },
-        {
-          "name": "Ara",
+          "name": "Alois Gellens",
           "perf": "5.40",
           "date": "17 juil 2026",
           "place": "Paris",
@@ -1376,14 +1411,6 @@ const achievements = {
           "date": "04 juil 2026",
           "place": "Stadium Municipal, Albi (FRA)",
           "raw_date": "04 JUL 2026"
-        },
-        {
-          "name": "Occ",
-          "perf": "7.71",
-          "date": "4 juil 2026",
-          "place": "Albi",
-          "raw_date": "04.07.26",
-          "source": "FFA-503"
         }
       ],
       "Triple": [
@@ -1443,9 +1470,8 @@ const achievements = {
           "name": "Shade Laporal",
           "perf": "52\"98",
           "date": "13 juin 2026",
-          "place": "Mannheim (GER)",
-          "raw_date": "13.06.26",
-          "source": "FFA-140"
+          "place": "Michael-Hoffmann-Stadion, Mannheim (GER)",
+          "raw_date": "13 JUN 2026"
         }
       ],
       "800m": [
@@ -1490,14 +1516,29 @@ const achievements = {
           "source": "FFA-250"
         }
       ],
+      "100mH": [
+        {
+          "name": "Lenny Pawlowicz",
+          "perf": "13\"32",
+          "date": "17 juil 2026",
+          "place": "Stade Charléty, Paris (FRA)",
+          "raw_date": "17 JUL 2026"
+        },
+        {
+          "name": "Zola Ndouma-mona",
+          "perf": "13\"35",
+          "date": "14 mai 2026",
+          "place": "Univ. of Arizona Roy P. Drachman Stadium, Tucson, AZ (USA)",
+          "raw_date": "14 MAY 2026"
+        }
+      ],
       "400mH": [
         {
           "name": "Talyna Ligier",
           "perf": "58\"74",
           "date": "20 juin 2026",
-          "place": "Tarare",
-          "raw_date": "20.06.26",
-          "source": "FFA-340"
+          "place": "Stade L. Masson, Tarare (FRA)",
+          "raw_date": "20 JUN 2026"
         }
       ],
       "3000m Steeple": [
@@ -1537,9 +1578,8 @@ const achievements = {
           "name": "Charlotte Sorin",
           "perf": "1.82",
           "date": "17 mai 2026",
-          "place": "Montreuil",
-          "raw_date": "17.05.26",
-          "source": "FFA-501"
+          "place": "Stade Jean Delbert, Montreuil (FRA)",
+          "raw_date": "17 MAY 2026"
         },
         {
           "name": "Heloise Mariette",
