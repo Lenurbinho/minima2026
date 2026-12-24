@@ -105,6 +105,16 @@ const achievements = {
           "source": "FFA-261"
         }
       ],
+      "Marathon": [
+        {
+          "name": "Emmanuel Roudolff-Levisse",
+          "perf": "2h05'58\"",
+          "date": "12 avr 2026",
+          "place": "Paris",
+          "raw_date": "12.04.26",
+          "source": "FFA-295"
+        }
+      ],
       "400mH": [
         {
           "name": "Clement Ducos",
